@@ -8,7 +8,7 @@ I build systems that sit at the intersection of **software, automation, and hard
 - 🏭 **Process Engineering Intern @ Valeo India Pvt. Ltd.** — Automotive e-Axle EOL/ROL dynamic testing, ITAC communications, wire harness diagnostics, and training ~12 interns/trainees
 - 🤖 **Former AI/ML Intern @ Edu-vercity** — Neural networks, data preprocessing/synthesis, model training, and validation
 - 🏆 **Achievements:** Winner, Sparkthon (GDSC 2024) | Runner-Up, Idea Pitch Competition (Visiotech 2025)
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/krishna-shinde-bb4006251) • [Email](krishna.shinde.787@proton.me)
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/krishna-shinde-bb4006251) • [Email](krishna.shinde.787@proton.me) • [Portfolio]( https://kriahana.github.io/port-nox-portfolio/#)
 
 ---
 
